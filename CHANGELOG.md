@@ -6,6 +6,36 @@ uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-02
+
+WebOCU Dock is now a native webOS app, written in Rust and drawn with SDL2 on the TV's GPU, under
+the same app id, `webocu.dock`. It replaces the 0.3 web app. The package is
+`webocu.dock_0.4.1_arm.ipk`.
+
+Upgrading from 0.3: turn off the HOME button and the keep-alive in the web dock's Tweaks first (or
+uninstall it), so that no hook of the web dock stays behind. The settings start from the defaults.
+
+### Changed
+
+- A native app in the Developer Mode jail: no web runtime and no helper service. It stays in memory
+  when hidden and comes back at once; the first frame is drawn from its cache in about 0.7 s.
+- Root, where the TV refuses the app, goes through the Homebrew Channel's exec: the list of apps
+  with their icons, starting an app, the HOME button. Without root the dock shows the launch points
+  with letter tiles.
+- Settings → General → Language: **TV settings**, the default, takes the TV's menu language once, at
+  the first start (English when the TV cannot tell quickly or speaks a language the dock lacks).
+  English, Russian, German, Spanish, French, Polish, Serbian and Ukrainian can be chosen.
+- The HOME button moved from Tweaks to General.
+- The icons swell only under the pointer, not under the focus of the arrows.
+- Transparency is applied element by element, not to the layer as a whole.
+
+### Removed
+
+- Tweaks: the helper service and its privileges, switching the app ID, the window type, keep-alive.
+- Autostart.
+- SSAP pairing (root reads the list instead).
+- Bulgarian, Croatian, Portuguese and Chinese.
+
 ## [0.3.2] - 2026-11-13 - Initial public release
 
 WebOCU Dock, an overlay app launcher for webOS TV. Also available from the Homebrew Channel catalog at
@@ -34,5 +64,6 @@ WebOCU Dock, an overlay app launcher for webOS TV. Also available from the Homeb
 - Third-party notices with the origin, the SHA-256 and the corresponding source of the GPL-3.0
   library, and the MIT notice of Hearth, inside the package.
 
-[Unreleased]: https://github.com/webocu/webocu-dock/compare/v0.3.2...HEAD
+[Unreleased]: https://github.com/webocu/webocu-dock/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/webocu/webocu-dock/releases/tag/v0.4.1
 [0.3.2]: https://github.com/webocu/webocu-dock/releases/tag/v0.3.2

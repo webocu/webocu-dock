@@ -1,41 +1,30 @@
 #!/bin/sh
-# Build the .ipk from a clean stage under build/: only what belongs to the app
-# and to the helper service is copied out of source/.
-#
-# Run: make package
-set -e
+# Stages the app and builds the ipk with ares-package (ares-cli-rs). Runs in the build container.
+#   sh tools/package.sh <arm binary> <libSDL2-2.0.so.0> <version>
+# The package: the binary, lib/libSDL2-2.0.so.0 (SDL-webOS, found through the binary's RPATH),
+# scripts/collect.sh (the root helper), appinfo.json, the icons and the licences.
+set -eu
+BIN=$1
+SDL=$2
+VERSION=$3
+APP_ID=${APP_ID:-webocu.dock}
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+NDK=${WEBOS_NDK:-/opt/arm-webos-linux-gnueabi_sdk-buildroot}
+STAGE=$ROOT/build/pkg/$APP_ID
 
-SRC=source
-STAGE=build/webocu.dock
-OUT=dist
-APP_ID=webocu.dock
-SERVICE_SRC=$SRC/service
-SERVICE_STAGE=build/services/$APP_ID.service
+rm -rf "$ROOT/build/pkg"
+mkdir -p "$STAGE/lib" "$STAGE/scripts" "$STAGE/licenses" "$ROOT/dist"
+install -m 755 "$BIN" "$STAGE/webocu-dock"
+"$NDK/bin/arm-webos-linux-gnueabi-strip" --strip-unneeded -o "$STAGE/lib/libSDL2-2.0.so.0" "$(readlink -f "$SDL")"
+chmod 755 "$STAGE/lib/libSDL2-2.0.so.0"
+install -m 755 "$ROOT/pkg/scripts/collect.sh" "$STAGE/scripts/collect.sh"
+# The HOME button's key engine (webocu-dock's, shared with it) and what it injects.
+mkdir -p "$STAGE/homehook"
+install -m 755 "$ROOT/pkg/homehook/ezinject" "$ROOT/pkg/homehook/libinputhookpp.so" "$ROOT/pkg/homehook/homehook.sh" "$STAGE/homehook/"
+sed "s/@VERSION@/$VERSION/" "$ROOT/pkg/appinfo.json" > "$STAGE/appinfo.json"
+install -m 644 "$ROOT/pkg/icon.png" "$ROOT/pkg/largeIcon.png" "$STAGE/"
+install -m 644 "$ROOT/LICENSE" "$ROOT/THIRD_PARTY_NOTICES.md" "$ROOT"/pkg/licenses/*.txt "$STAGE/licenses/"
 
-# Version bumping is now explicit (via make version-bump or make deploy).
-# Package target is idempotent by default: use PART=patch to bump during packaging.
-sh tools/version.sh "${PART:-keep}"
-
-rm -rf "$STAGE" build/services
-mkdir -p "$STAGE" "$OUT" "$SERVICE_STAGE"
-
-# Copy everything from source/ except service/ (service is packaged separately).
-cp -R "$SRC"/* "$STAGE/"
-rm -rf "$STAGE/service"
-
-# Remove build inputs: version marker and documentation.
-rm -f "$STAGE/version.txt"
-find "$STAGE" -name '*.md' -delete
-
-echo "  + source/* (excluding service/)"
-
-# Copy and rename service to the correct ID
-if [ -d "$SERVICE_SRC" ]; then
-  cp -R "$SERVICE_SRC"/* "$SERVICE_STAGE/"
-  echo "  + service/ → services/$APP_ID.service/ (service)"
-fi
-
-# shellcheck disable=SC2086
-ares-package -o "$OUT" "$STAGE" "$SERVICE_STAGE"
-
-ls -la "$OUT"
+rm -f "$ROOT/dist/${APP_ID}_${VERSION}_"*.ipk
+ares-package -o "$ROOT/dist" "$STAGE"
+ls -l "$ROOT/dist/${APP_ID}_${VERSION}_"*.ipk

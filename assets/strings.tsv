@@ -1,0 +1,238 @@
+key	en	ru	de	es	fr	pl	sr	uk
+app.title	WebOCU Dock	WebOCU Dock	WebOCU Dock	WebOCU Dock	WebOCU Dock	WebOCU Dock	WebOCU Dock	WebOCU Dock
+dock.settings	Settings	Настройки	Einstellungen	Ajustes	Réglages	Ustawienia	Подешавања	Налаштування
+dock.home	webOS Home	webOS Home	webOS Home	webOS Home	webOS Home	webOS Home	webOS Home	webOS Home
+dock.sysSettings	webOS Settings	Настройки webOS	webOS-Einstellungen	Ajustes de webOS	Réglages webOS	Ustawienia webOS	webOS подешавања	Налаштування webOS
+dock.powerOff	Power Off	Выключение	Ausschalten	Apagar	Éteindre	Wyłączanie	Искључивање	Вимкнення
+dock.restart	Restart	Перезагрузка	Neustart	Reiniciar	Redémarrer	Uruchom ponownie	Поновно покретање	Перезавантаження
+dock.screenOff	Screen Off	Откл. экрана	Bildschirm aus	Pantalla apagada	Écran éteint	Ekran wyłączony	Искључи екран	Вимк. екрана
+dock.eco	Eco mode	Эко-режим	Eco-Modus	Modo Eco	Mode Eco	Tryb Eco	Еко режим	Еко-режим
+dock.sleep	Sleep timer	Таймер сна	Sleep-Timer	Temporizador de apagado	Minuterie de veille	Wyłącznik czasowy	Тајмер за гашење	Таймер сну
+dock.submenu	Submenu	Подменю	Untermenü	Submenú	Sous-menu	Podmenu	Подмени	Підменю
+dock.sub.i1	Item 1	Пункт 1	Eintrag 1	Elemento 1	Élément 1	Pozycja 1	Ставка 1	Пункт 1
+dock.sub.i2	Item 2	Пункт 2	Eintrag 2	Elemento 2	Élément 2	Pozycja 2	Ставка 2	Пункт 2
+dock.sub.i3	Item 3	Пункт 3	Eintrag 3	Elemento 3	Élément 3	Pozycja 3	Ставка 3	Пункт 3
+dock.sub.i4	Item 4	Пункт 4	Eintrag 4	Elemento 4	Élément 4	Pozycja 4	Ставка 4	Пункт 4
+dock.sub.i5	Item 5	Пункт 5	Eintrag 5	Elemento 5	Élément 5	Pozycja 5	Ставка 5	Пункт 5
+dock.sub.i6	Item 6	Пункт 6	Eintrag 6	Elemento 6	Élément 6	Pozycja 6	Ставка 6	Пункт 6
+dock.sub.i7	Item 7	Пункт 7	Eintrag 7	Elemento 7	Élément 7	Pozycja 7	Ставка 7	Пункт 7
+dock.sub.i8	Item 8	Пункт 8	Eintrag 8	Elemento 8	Élément 8	Pozycja 8	Ставка 8	Пункт 8
+dock.sub.hint.may	May stay empty; Settings is always kept	Можно оставить пустым; Настройки остаются всегда	Darf leer bleiben; Einstellungen bleiben immer erhalten	Puede quedar vacío; Ajustes siempre se conserva	Peut rester vide ; Réglages est toujours conservé	Może zostać pusta; Ustawienia zawsze pozostają	Може остати празна; Подешавања се увек задржавају	Можна залишити порожнім; Налаштування залишаються завжди
+dock.loading	Reading the list of apps…	Читаю список приложений…	Liste der Apps wird gelesen…	Leyendo la lista de aplicaciones…	Lecture de la liste des applications…	Wczytywanie listy aplikacji…	Читам списак апликација…	Читаю список програм…
+dock.empty	No user apps are installed.	Пользовательских приложений не установлено.	Keine Benutzer-Apps installiert.	No hay aplicaciones de usuario instaladas.	Aucune application utilisateur installée.	Brak zainstalowanych aplikacji użytkownika.	Нема инсталираних корисничких апликација.	Немає встановлених користувацьких програм.
+dock.allHidden	All apps are hidden. Turn them on in {path}.	Все приложения скрыты. Включите их: {path}.	Alle Apps sind ausgeblendet. Einschalten unter: {path}.	Todas las aplicaciones están ocultas. Actívelas en: {path}.	Toutes les applications sont masquées. Activez-les : {path}.	Wszystkie aplikacje są ukryte. Włącz je: {path}.	Све апликације су скривене. Укључите их: {path}.	Усі програми приховано. Увімкніть їх: {path}.
+dock.failed	The list of apps could not be read.	Не удалось прочитать список приложений.	Die Liste der Apps konnte nicht gelesen werden.	No se pudo leer la lista de aplicaciones.	Impossible de lire la liste des applications.	Nie udało się odczytać listy aplikacji.	Списак апликација није могао да се прочита.	Не вдалося прочитати список програм.
+dock.failed.hint	Try {path}.	Попробуйте: {path}.	Versuchen Sie: {path}.	Pruebe: {path}.	Essayez : {path}.	Spróbuj: {path}.	Покушајте: {path}.	Спробуйте: {path}.
+apps.refresh	Read the list again	Перечитать список	Liste neu einlesen	Volver a leer la lista	Relire la liste	Wczytaj listę ponownie	Поново учитај списак	Перечитати список
+apps.refresh.hint	Picks up apps installed or removed since	Подхватывает установленные и удалённые с тех пор приложения	Übernimmt seither installierte oder entfernte Apps	Recoge las aplicaciones instaladas o eliminadas desde entonces	Prend en compte les applications installées ou supprimées depuis	Uwzględnia aplikacje zainstalowane lub usunięte od tego czasu	Укључује апликације инсталиране или уклоњене у међувремену	Підхоплює програми, встановлені чи видалені відтоді
+apps.home	Open webOS Home	Открыть webOS Home	webOS Home öffnen	Abrir webOS Home	Ouvrir webOS Home	Otwórz webOS Home	Отвори webOS Home	Відкрити webOS Home
+apps.home.hint	For when no quick button opens it	На случай, если ни одна быстрая кнопка его не открывает	Für den Fall, dass keine Schnellstarttaste es öffnet	Por si ningún botón rápido lo abre	Au cas où aucun bouton rapide ne l'ouvre	Na wypadek, gdy żaden szybki przycisk go nie otwiera	За случај да га ниједно брзо дугме не отвара	На випадок, якщо жодна швидка кнопка його не відкриває
+apps.via.service	Root service	Сервис с root	Root-Dienst	Servicio root	Service root	Usługa z rootem	Сервис са root-ом	Сервіс з root
+apps.via.appmgr	App manager	Менеджер приложений	App-Manager	Gestor de apps	Gestionnaire d’apps	Menedżer aplikacji	Менаџер апликација	Менеджер застосунків
+apps.via.mock	Browser mock	Мок браузера	Browser-Attrappe	Simulación del navegador	Simulation navigateur	Symulacja przeglądarki	Симулација прегледача	Мок браузера
+apps.refreshed	List updated	Список обновлён	Liste aktualisiert	Lista actualizada	Liste mise à jour	Lista zaktualizowana	Списак ажуриран	Список оновлено
+section.common	General	Общие	Allgemein	General	Général	Ogólne	Опште	Загальні
+section.common.short	General	Общие	Allgemein	General	Général	Ogólne	Опште	Загальні
+section.common.sub	Language, clock, startup and reset	Язык, часы, запуск и сброс	Sprache, Uhr, Start und Zurücksetzen	Idioma, reloj, inicio y restablecimiento	Langue, horloge, démarrage et réinitialisation	Język, zegar, uruchamianie i reset	Језик, сат, покретање и ресетовање	Мова, годинник, запуск і скидання
+section.look	Appearance	Внешний вид	Darstellung	Apariencia	Apparence	Wygląd	Изглед	Вигляд
+section.look.short	Appearance	Вид	Darstellung	Apariencia	Apparence	Wygląd	Изглед	Вигляд
+section.look.sub	Theme, background, dock, hints, quick launch and notifications	Тема, фон, док, подсказки, быстрый вызов и уведомления	Design, Hintergrund, Dock, Hinweise, Schnellstart und Benachrichtigungen	Tema, fondo, dock, pistas, inicio rápido y notificaciones	Thème, arrière-plan, dock, infobulles, lancement rapide et notifications	Motyw, tło, dock, podpowiedzi, szybkie uruchamianie i powiadomienia	Тема, позадина, док, савети, брзо покретање и обавештења	Тема, фон, док, підказки, швидкий виклик і сповіщення
+section.apps	Applications	Приложения	Apps	Aplicaciones	Applications	Aplikacje	Апликације	Програми
+section.apps.short	Apps	Приложения	Apps	Apps	Applis	Aplikacje	Апликације	Програми
+section.apps.sub	Which apps the dock shows	Какие приложения показывать в доке	Welche Apps das Dock zeigt	Qué aplicaciones muestra el dock	Applications affichées dans le dock	Które aplikacje pokazuje dok	Које апликације док приказује	Які програми показує док
+section.dock	Dock	Док	Dock	Dock	Dock	Dok	Док	Док
+section.about	About	О программе	Über	Acerca de	À propos	O programie	О програму	Про програму
+section.about.short	About	О программе	Über	Acerca de	À propos	O programie	О програму	Про програму
+section.about.sub	Version and author	Версия и автор	Version und Autor	Versión y autor	Version et auteur	Wersja i autor	Верзија и аутор	Версія та автор
+app.language	Language	Язык интерфейса	Sprache	Idioma	Langue	Język	Језик	Мова
+app.language.hint	Language of WebOCU Dock; by default the TV's language	Язык WebOCU Dock; по умолчанию язык телевизора	Sprache von WebOCU Dock; als Vorgabe die Sprache des Fernsehers	Idioma de WebOCU Dock; por defecto, el idioma del televisor	Langue de WebOCU Dock ; par défaut, celle du téléviseur	Język WebOCU Dock; domyślnie język telewizora	Језик WebOCU Dock; подразумевано језик телевизора	Мова WebOCU Dock; типово мова телевізора
+lang.en	English	English	English	English	English	English	English	English
+lang.ru	Русский	Русский	Русский	Русский	Русский	Русский	Русский	Русский
+lang.de	Deutsch	Deutsch	Deutsch	Deutsch	Deutsch	Deutsch	Deutsch	Deutsch
+lang.fr	Français	Français	Français	Français	Français	Français	Français	Français
+lang.es	Español	Español	Español	Español	Español	Español	Español	Español
+lang.pl	Polski	Polski	Polski	Polski	Polski	Polski	Polski	Polski
+lang.uk	Українська	Українська	Українська	Українська	Українська	Українська	Українська	Українська
+lang.sr	Српски	Српски	Српски	Српски	Српски	Српски	Српски	Српски
+look.theme	Theme	Тема	Thema	Tema	Thème	Motyw	Тема	Тема
+look.bg	Background	Фон	Hintergrund	Fondo	Arrière-plan	Tło	Позадина	Фон
+look.theme.sub	Mode, contrast and accent colour	Режим, контраст и цвет акцента	Modus, Kontrast und Akzentfarbe	Modo, contraste y color de acento	Mode, contraste et couleur d'accent	Tryb, kontrast i kolor akcentu	Режим, контраст и боја акцента	Режим, контраст і колір акценту
+look.bg.sub	Pictures behind the dock and the window, and the transparency	Картинки за доком и окном и прозрачность	Bilder hinter Dock und Fenster sowie Transparenz	Imágenes tras el dock y la ventana, y la transparencia	Images derrière le dock et la fenêtre, et transparence	Obrazy za dockiem i oknem oraz przezroczystość	Слике иза дока и прозора и провидност	Зображення за доком і вікном та прозорість
+look.dock.sub	Columns, rows, side and position	Колонки, строки, сторона и положение	Spalten, Zeilen, Seite und Position	Columnas, filas, lado y posición	Colonnes, lignes, côté et position	Kolumny, wiersze, strona i położenie	Колоне, редови, страна и положај	Колонки, рядки, сторона й положення
+look.toasts.sub	Where the balloon appears	Где появляется уведомление	Wo die Meldung erscheint	Dónde aparece el aviso	Où s'affiche la notification	Gdzie pojawia się powiadomienie	Где се појављује обавештење	Де з'являється сповіщення
+app.darkMode	Dark mode	Тёмный режим	Dunkler Modus	Modo oscuro	Mode sombre	Tryb ciemny	Тамни режим	Темний режим
+app.darkMode.hint	Off — the light palette, on both contrast levels	Выключен — светлая палитра, в обычном и контрастном виде	Aus — die helle Palette, auf beiden Kontraststufen	Apagado — la paleta clara, en ambos niveles de contraste	Désactivé — la palette claire, aux deux niveaux de contraste	Wyłączony — jasna paleta, na obu poziomach kontrastu	Искључено — светла палета, на оба нивоа контраста	Вимкнено — світла палітра, на обох рівнях контрасту
+app.contrast	Contrast theme	Контрастная тема	Kontrastthema	Tema de contraste	Thème contrasté	Motyw kontrastowy	Контрастна тема	Контрастна тема
+app.contrast.hint	Plain black or plain white, selector in the accent colour	Чистый чёрный или белый, выделение цветом	Reines Schwarz oder reines Weiß, Auswahl in der Akzentfarbe	Negro puro o blanco puro, la selección en el color de acento	Noir pur ou blanc pur, la sélection dans la couleur d'accent	Czysta czerń albo czysta biel, zaznaczenie w kolorze akcentu	Чисто црна или чисто бела, избор у боји акцента	Чистий чорний або чистий білий, вибір у кольорі акценту
+app.accent	Accent colour	Цвет	Akzentfarbe	Color de acento	Couleur d'accent	Kolor akcentu	Боја акцента	Колір акценту
+app.accent.hint	Colour of the highlights: active section, switches, sliders	Цвет выделения: активный раздел, переключатели, ползунки	Farbe der Hervorhebungen: Abschnitt, Schalter, Regler	Color de las marcas: sección activa, interruptores, deslizadores	Couleur des marques : section active, interrupteurs, curseurs	Kolor wyróżnień: aktywna sekcja, przełączniki, suwaki	Боја ознака: активни одељак, прекидачи, клизачи	Колір позначок: активний розділ, перемикачі, повзунки
+accent.red	Red	Красный	Rot	Rojo	Rouge	Czerwony	Црвена	Червоний
+accent.orange	Orange	Оранжевый	Orange	Naranja	Orange	Pomarańczowy	Наранџаста	Оранжевий
+accent.amber	Amber	Янтарный	Bernstein	Ámbar	Ambre	Bursztynowy	Ћилибарска	Бурштиновий
+accent.yellow	Yellow	Жёлтый	Gelb	Amarillo	Jaune	Żółty	Жута	Жовтий
+accent.lime	Lime	Лаймовый	Limette	Lima	Citron vert	Limonkowy	Лимета	Лаймовий
+accent.green	Green	Зелёный	Grün	Verde	Vert	Zielony	Зелена	Зелений
+accent.emerald	Emerald	Изумрудный	Smaragd	Esmeralda	Émeraude	Szmaragdowy	Смарагдна	Смарагдовий
+accent.teal	Teal	Бирюзовый	Blaugrün	Verde azulado	Bleu-vert	Morski	Тиркизна	Бірюзовий
+accent.cyan	Cyan	Голубой	Cyan	Cian	Cyan	Cyjan	Цијан	Циан
+accent.azure	Azure	Лазурный	Azur	Azur	Azur	Lazurowy	Азурна	Небесний
+accent.blue	Blue	Синий	Blau	Azul	Bleu	Niebieski	Плава	Синій
+accent.violet	Violet	Фиолетовый	Violett	Violeta	Violet	Fioletowy	Виолетна	Фіолетовий
+accent.purple	Purple	Сиреневый	Purpur	Púrpura	Pourpre	Purpurowy	Пурпурна	Пурпуровий
+accent.orchid	Orchid	Лиловый	Orchidee	Orquídea	Orchidée	Orchidea	Орхидеја	Орхідея
+accent.magenta	Magenta	Пурпурный	Magenta	Magenta	Magenta	Magenta	Магента	Маджента
+accent.pink	Pink	Розовый	Pink	Rosa	Rose	Różowy	Роза	Рожевий
+accent.gray	Grey	Серый	Grau	Gris	Gris	Szary	Сива	Сірий
+accent.silver	Silver	Серебряный	Silber	Plateado	Argent	Srebrny	Сребрна	Срібний
+accent.slate	Slate	Сланцевый	Schiefer	Pizarra	Ardoise	Łupkowy	Шкриљац	Сланцевий
+accent.white	White	Белый	Weiß	Blanco	Blanc	Biały	Бела	Білий
+accent.black	Black	Чёрный	Schwarz	Negro	Noir	Czarny	Црна	Чорний
+accent.crimson	Crimson	Малиновый	Karmesinrot	Carmesí	Cramoisi	Karmazynowy	Гримизна	Малиновий
+accent.gold	Gold	Золотой	Gold	Dorado	Or	Złoty	Златна	Золотий
+accent.mint	Mint	Мятный	Minze	Menta	Menthe	Miętowy	Мента	М'ятний
+accent.sky	Sky	Небесный	Himmelblau	Celeste	Ciel	Niebieski nieba	Небеска	Небесний
+accent.indigo	Indigo	Индиго	Indigo	Índigo	Indigo	Indygo	Индиго	Індиго
+accent.rose	Rose	Алый	Rose	Rosa oscuro	Rose foncé	Różany	Ружа	Червоно-рожевий
+accent.coral	Coral	Коралловый	Koralle	Coral	Corail	Koralowy	Корална	Кораловий
+app.bg	Main	Основной	Haupt	Principal	Principal	Główne	Главна	Основний
+app.bg.hint	How solid the picture behind the dock and the rows is; none at the left end	Насколько плотная картинка за доком и строками; слева — без неё	Wie deckend das Bild hinter dem Dock und den Zeilen ist; links keines	Cuán densa es la imagen detrás del dock y las filas; ninguna a la izquierda	Densité de l'image derrière le dock et les lignes ; aucune à gauche	Jak gęsty jest obraz za dokiem i wierszami; z lewej żadnego	Колико је густа слика иза дока и редова; лево ниједна	Наскільки щільне зображення за доком і рядками; ліворуч — жодного
+app.bgRail	Icon columns	Колонки иконок	Symbolspalten	Columnas de iconos	Colonnes d'icônes	Kolumny ikon	Колоне иконица	Колонки іконок
+app.bgRail.hint	The same for the icon rail, a picture and a slider of its own	То же для колонки с иконками: своя картинка и свой ползунок	Dasselbe für die Symbolleiste: eigenes Bild, eigener Regler	Lo mismo para la columna de iconos: su imagen y su control	La même chose pour la colonne d'icônes : son image, son curseur	To samo dla kolumny ikon: własny obraz i własny suwak	Исто за колону с иконама: своја слика и свој клизач	Те саме для колонки з піктограмами: власне зображення й повзунок
+app.transparency	Transparency	Прозрачность	Transparenz	Transparencia	Transparence	Przezroczystość	Провидност	Прозорість
+app.transparency.hint	How much of the picture shows through the panel; none at the left end	Сколько картинки видно сквозь панель; слева — ничего	Wie viel vom Bild durch das Panel scheint; links — nichts	Cuánto de la imagen se ve a través del panel; a la izquierda, nada	Quelle part de l'image se voit à travers le panneau ; à gauche, aucune	Ile obrazu widać przez panel; po lewej — nic	Колико се слике види кроз плочу; лево — ништа	Скільки зображення видно крізь панель; ліворуч — нічого
+dock.columns	Columns	Колонки	Spalten	Columnas	Colonnes	Kolumny	Колоне	Колонки
+dock.columns.hint	How many columns of icons the dock has	Сколько колонок иконок в доке	Wie viele Symbolspalten das Dock hat	Cuántas columnas de iconos tiene el dock	Nombre de colonnes d'icônes du dock	Ile kolumn ikon ma dok	Колико колона икона има док	Скільки колонок піктограм у доку
+dock.rows	Rows	Строки	Zeilen	Filas	Rangées	Wiersze	Редови	Рядки
+dock.rows.hint	How many rows of icons are on screen before the list scrolls	Сколько рядов иконок видно до прокрутки	Wie viele Symbolzeilen sichtbar sind, bevor die Liste scrollt	Cuántas filas de iconos se ven antes de desplazarse	Nombre de rangées d'icônes visibles avant le défilement	Ile wierszy ikon widać przed przewijaniem	Колико редова икона се види пре померања	Скільки рядів піктограм видно до прокручування
+dock.side	Position	Расположение	Position	Posición	Position	Położenie	Положај	Розташування
+dock.side.hint	Which edge of the screen the dock stands at	У какого края экрана стоит док	An welchem Bildschirmrand das Dock steht	En qué borde de la pantalla está el dock	Bord de l'écran où se trouve le dock	Przy której krawędzi ekranu stoi dok	Уз коју ивицу екрана стоји док	Біля якого краю екрана стоїть док
+dock.offsetX	Offset from the edge	Отступ от края	Abstand vom Rand	Distancia al borde	Distance du bord	Odstęp od krawędzi	Размак од ивице	Відступ від краю
+dock.offsetX.hint	Distance from that edge of the screen, up to its middle	Расстояние от этого края экрана, до его середины	Abstand von diesem Bildschirmrand, bis zur Mitte	Distancia a ese borde de la pantalla, hasta el centro	Distance à ce bord de l'écran, jusqu'au milieu	Odległość od tej krawędzi ekranu, do jego środka	Растојање од те ивице екрана, до средине	Відстань від цього краю екрана, до середини
+dock.offsetY	Vertical position	Положение по вертикали	Vertikale Position	Posición vertical	Position verticale	Położenie w pionie	Вертикални положај	Положення по вертикалі
+dock.offsetY.hint	Left of the middle — higher, right of it — lower; centred in the middle	Левее середины — выше, правее — ниже; посередине — по центру	Links der Mitte höher, rechts tiefer; in der Mitte zentriert	A la izquierda del centro, más arriba; a la derecha, más abajo; en el centro, centrado	À gauche du milieu plus haut, à droite plus bas ; au milieu, centré	Na lewo od środka wyżej, na prawo niżej; pośrodku wyśrodkowany	Лево од средине више, десно ниже; у средини центрирано	Лівіше середини — вище, правіше — нижче; посередині — по центру
+dock.effect	Entrance effect	Эффект появления	Einblendeffekt	Efecto de entrada	Effet d'entrée	Efekt pojawiania się	Ефекат појављивања	Ефект появи
+dock.effect.hint	How the dock comes onto the screen	Как док появляется на экране	Wie das Dock auf den Bildschirm kommt	Cómo aparece el dock en la pantalla	Comment le dock apparaît à l'écran	Jak dock pojawia się na ekranie	Како се док појављује на екрану	Як док з'являється на екрані
+dock.effect.edge	Slide from the dock's side	Выезд со стороны дока	Von der Seite des Docks gleiten	Deslizar desde el lado del dock	Glisser depuis le côté du dock	Wysuwanie ze strony docka	Клизање са стране дока	Виїзд зі сторони дока
+dock.effect.opposite	Slide from the opposite side	Выезд с противоположной стороны	Von der Gegenseite gleiten	Deslizar desde el lado opuesto	Glisser depuis le côté opposé	Wysuwanie z przeciwnej strony	Клизање са супротне стране	Виїзд з протилежної сторони
+dock.effect.top	Slide from the top	Выезд сверху	Von oben gleiten	Deslizar desde arriba	Glisser depuis le haut	Wysuwanie z góry	Клизање одозго	Виїзд зверху
+dock.effect.bottom	Slide from the bottom	Выезд снизу	Von unten gleiten	Deslizar desde abajo	Glisser depuis le bas	Wysuwanie z dołu	Клизање одоздо	Виїзд знизу
+dock.effect.fade	Fade	Плавно	Einblenden	Fundido	Fondu	Zanikanie	Бледење	Плавно
+dock.effect.pop	Pop	Увеличение	Aufpoppen	Aparecer	Zoom	Powiększenie	Увећање	Збільшення
+dock.effect.none	None	Без эффекта	Keiner	Ninguno	Aucun	Brak	Без ефекта	Без ефекту
+dock.magnify	Icon magnification	Увеличение иконок	Symbolvergrößerung	Ampliación de iconos	Agrandissement des icônes	Powiększanie ikon	Увећање иконица	Збільшення іконок
+dock.magnify.hint	How much the icons grow under the focus and the pointer	Насколько растут иконки под фокусом и курсором	Wie stark die Symbole unter dem Fokus und dem Zeiger wachsen	Cuánto crecen los iconos bajo el foco y el puntero	À quel point les icônes grossissent sous le focus et le pointeur	Jak bardzo ikony rosną pod fokusem i kursorem	Колико иконице расту под фокусом и показивачем	Наскільки збільшуються іконки під фокусом і курсором
+dock.magnify.off	Off	Выкл	Aus	Desactivada	Désactivé	Wył.	Искључено	Вимк
+dock.magnify.small	Small	Малое	Klein	Pequeña	Faible	Małe	Мало	Мале
+dock.magnify.medium	Medium	Среднее	Mittel	Media	Moyen	Średnie	Средње	Середнє
+dock.magnify.large	Large	Большое	Groß	Grande	Fort	Duże	Велико	Велике
+dock.quick	Quick launch	Быстрый вызов	Schnellstart	Acceso rápido	Lancement rapide	Szybkie uruchamianie	Брзо покретање	Швидкий виклик
+dock.quick.hint	Buttons at the foot of the dock	Кнопки внизу дока	Tasten am unteren Rand des Docks	Botones al pie del dock	Boutons en bas du dock	Przyciski na dole docka	Дугмад на дну дока	Кнопки внизу дока
+dock.quick.sub	Four buttons at the foot of the dock, left to right	Четыре кнопки внизу дока, слева направо	Vier Tasten am unteren Rand des Docks, von links nach rechts	Cuatro botones al pie del dock, de izquierda a derecha	Quatre boutons en bas du dock, de gauche à droite	Cztery przyciski na dole docka, od lewej do prawej	Четири дугмета на дну дока, слева надесно	Чотири кнопки внизу дока, зліва направо
+dock.quick.b1	Button 1	Кнопка 1	Taste 1	Botón 1	Bouton 1	Przycisk 1	Дугме 1	Кнопка 1
+dock.quick.b2	Button 2	Кнопка 2	Taste 2	Botón 2	Bouton 2	Przycisk 2	Дугме 2	Кнопка 2
+dock.quick.b3	Button 3	Кнопка 3	Taste 3	Botón 3	Bouton 3	Przycisk 3	Дугме 3	Кнопка 3
+dock.quick.b4	Button 4	Кнопка 4	Taste 4	Botón 4	Bouton 4	Przycisk 4	Дугме 4	Кнопка 4
+dock.quick.hint.wide	Shown from two columns up	Показывается от двух колонок	Ab zwei Spalten sichtbar	Se muestra desde dos columnas	Affiché à partir de deux colonnes	Widoczny od dwóch kolumn	Приказује се од две колоне навише	Показується від двох колонок
+dock.quick.hint.near	Left of Settings	Слева от настроек	Links neben den Einstellungen	A la izquierda de Ajustes	À gauche des réglages	Na lewo od ustawień	Лево од подешавања	Ліворуч від налаштувань
+dock.quick.hint.b4	With Submenu, Settings opens from its items	При «Подменю» настройки открываются из его пунктов	Bei Untermenü öffnen sich die Einstellungen aus seinen Einträgen	Con Submenú, los ajustes se abren desde sus elementos	Avec Sous-menu, les réglages s'ouvrent depuis ses éléments	Przy Podmenu ustawienia otwierają się z jego elementów	Са Подменијем се подешавања отварају из његових ставки	Якщо «Підменю», налаштування відкриваються з його пунктів
+dock.quick.empty	Empty	Пусто	Leer	Vacío	Vide	Puste	Празно	Порожньо
+dock.store	LG Store	LG Store	LG Store	LG Store	LG Store	LG Store	LG Store	LG Store
+dock.browser	Browser	Браузер	Browser	Navegador	Navigateur	Przeglądarka	Прегледач	Браузер
+dock.media	Media Player	Медиаплеер	Mediaplayer	Reproductor multimedia	Lecteur multimédia	Odtwarzacz multimediów	Медија плејер	Медіаплеєр
+dock.homeHub	Home Dashboard	Панель управления домом	Smart-Home-Dashboard	Panel de control del hogar	Tableau de bord de la maison	Panel sterowania domem	Контролна табла дома	Панель керування домом
+dock.labels	Display time	Время показа	Anzeigedauer	Tiempo visible	Durée d'affichage	Czas wyświetlania	Трајање приказа	Час показу
+dock.labels.hint	Seconds the name stays after an arrow or the pointer moves the focus	Сколько секунд имя видно после того, как фокус сдвинули стрелками или курсором	Sekunden, die der Name bleibt, nachdem Pfeiltasten oder der Zeiger den Fokus bewegt haben	Segundos que el nombre permanece tras mover el foco con las flechas o el puntero	Secondes pendant lesquelles le nom reste après un déplacement du focus aux flèches ou au pointeur	Ile sekund nazwa jest widoczna po przesunięciu fokusu strzałkami lub wskaźnikiem	Колико секунди назив стоји након померања фокуса стрелицама или показивачем	Скільки секунд назва видна після того, як фокус зсунули стрілками чи курсором
+dock.labelPlace	Hint placement	Положение подсказки	Position der Hinweise	Posición de las pistas	Position des infobulles	Położenie podpowiedzi	Положај савета	Розташування підказки
+dock.labelPlace.hint	Where the name of the focused tile stands	Где стоит имя выбранной плитки	Wo der Name der fokussierten Kachel steht	Dónde aparece el nombre del icono enfocado	Où se place le nom de la tuile active	Gdzie stoi nazwa wybranego kafelka	Где стоји назив изабране плочице	Де стоїть назва вибраної плитки
+dock.labelPlace.tile	Next to the icon	Рядом с иконкой	Neben dem Symbol	Junto al icono	Près de l'icône	Obok ikony	Уз иконицу	Біля іконки
+dock.labelPlace.dock	Next to the dock	Рядом с доком	Neben dem Dock	Junto al dock	Près du dock	Obok docka	Уз док	Біля дока
+hints.title	Hints	Подсказки	Hinweise	Pistas	Infobulles	Podpowiedzi	Савети	Підказки
+hints.sub	The name of the focused icon: when, where and how it looks	Имя выбранной иконки: когда, где и как оно выглядит	Der Name des fokussierten Symbols: wann, wo und wie er aussieht	El nombre del icono enfocado: cuándo, dónde y cómo se ve	Le nom de l'icône active : quand, où et comment il s'affiche	Nazwa wybranej ikony: kiedy, gdzie i jak wygląda	Назив изабране иконице: када, где и како изгледа	Назва вибраної іконки: коли, де і як вона виглядає
+hints.hint	The name of the focused icon	Имя выбранной иконки	Name des fokussierten Symbols	Nombre del icono enfocado	Nom de l'icône active	Nazwa wybranej ikony	Назив изабране иконице	Назва вибраної іконки
+hints.forApps	Hints for apps	Подсказки приложений	Hinweise für Apps	Pistas de aplicaciones	Infobulles des applications	Podpowiedzi aplikacji	Савети за апликације	Підказки застосунків
+hints.forQuick	Hints for quick buttons	Подсказки быстрого меню	Hinweise für Schnellstarttasten	Pistas de botones rápidos	Infobulles des boutons rapides	Podpowiedzi szybkich przycisków	Савети за брза дугмад	Підказки швидких кнопок
+hints.forSubmenu	Hints for the submenu	Подсказки подменю	Hinweise für das Untermenü	Pistas del submenú	Infobulles du sous-menu	Podpowiedzi podmenu	Савети за подмени	Підказки підменю
+hints.style	Style	Стиль	Stil	Estilo	Style	Styl	Стил	Стиль
+hints.style.pill	Pill	Капсула	Kapsel	Cápsula	Capsule	Kapsuła	Капсула	Капсула
+hints.style.soft	Soft	Мягкий	Weich	Suave	Doux	Miękki	Меко	М'який
+hints.style.solid	Solid	Заливка	Gefüllt	Relleno	Plein	Wypełniony	Испуна	Заливка
+hints.style.text	Text	Текст	Text	Texto	Texte	Tekst	Текст	Текст
+hints.style.compact	Compact	Компакт	Kompakt	Compacto	Compact	Kompaktowy	Компактно	Компактний
+hints.effect	Effect	Эффект	Effekt	Efecto	Effet	Efekt	Ефекат	Ефект
+hints.effect.slide	Slide	Сдвиг	Gleiten	Deslizar	Glissement	Przesuwanie	Клизање	Зсув
+hints.effect.fade	Fade	Плавно	Einblenden	Fundido	Fondu	Zanikanie	Бледење	Згасання
+hints.effect.pop	Pop	Увеличение	Aufpoppen	Aparecer	Zoom	Powiększenie	Увећање	Збільшення
+hints.effect.none	None	Без эффекта	Keiner	Ninguno	Aucun	Brak	Без ефекта	Без ефекту
+hints.colourText	Coloured text	Цветной текст	Farbiger Text	Texto de color	Texte coloré	Kolorowy tekst	Обојени текст	Кольоровий текст
+hints.colourText.hint	In the accent colour	Цветом акцента	In der Akzentfarbe	Con el color de acento	Dans la couleur d'accent	W kolorze akcentu	У боји акцента	Кольором акценту
+hints.colourBorder	Coloured border	Цветная рамка	Farbiger Rahmen	Borde de color	Bordure colorée	Kolorowa ramka	Обојени оквир	Кольорова рамка
+hints.colourBorder.hint	Frame in the accent colour	Рамка цветом акцента	Rahmen in der Akzentfarbe	Borde con el color de acento	Bordure dans la couleur d'accent	Ramka w kolorze akcentu	Оквир у боји акцента	Рамка кольором акценту
+app.clock	Clock and date	Часы и дата	Uhr und Datum	Reloj y fecha	Horloge et date	Zegar i data	Сат и датум	Годинник і дата
+clock.title	Clock and date	Часы и дата	Uhr und Datum	Reloj y fecha	Horloge et date	Zegar i data	Сат и датум	Годинник і дата
+app.timeFormat	Time format	Формат времени	Zeitformat	Formato de la hora	Format de l'heure	Format godziny	Формат времена	Формат часу
+app.dateFormat	Date format	Формат даты	Datumsformat	Formato de la fecha	Format de la date	Format daty	Формат датума	Формат дати
+app.clockColour	Clock in the accent colour	Цветные часы	Uhr in der Akzentfarbe	Reloj en el color de acento	Horloge en couleur d'accent	Zegar w kolorze akcentu	Сат у боји акцента	Годинник кольором акценту
+app.clockColour.hint	Off — the clock is written in the text colour	Выключено — часы записаны цветом текста	Aus — die Uhr steht in der Textfarbe	Apagado — el reloj va en el color del texto	Désactivé — l'horloge est de la couleur du texte	Wyłączone — zegar jest w kolorze tekstu	Искључено — сат је у боји текста	Вимкнено — годинник записано кольором тексту
+app.dateColour	Date in the accent colour	Цветная дата	Datum in der Akzentfarbe	Fecha en el color de acento	Date en couleur d'accent	Data w kolorze akcentu	Датум у боји акцента	Дата кольором акценту
+app.dateColour.hint	Off — the date is written in the text colour	Выключено — дата записана цветом текста	Aus — das Datum steht in der Textfarbe	Apagado — la fecha va en el color del texto	Désactivé — la date est de la couleur du texte	Wyłączone — data jest w kolorze tekstu	Искључено — датум је у боји текста	Вимкнено — дату записано кольором тексту
+app.clockBold	Bold type	Жирный шрифт	Fette Schrift	Letra negrita	Caractères gras	Pogrubiona czcionka	Подебљано писмо	Жирний шрифт
+app.clockBold.hint	Applies to the time and the date together	Относится и ко времени, и к дате	Gilt für Zeit und Datum zusammen	Se aplica a la hora y a la fecha juntas	S'applique à l'heure et à la date ensemble	Dotyczy godziny i daty razem	Односи се и на време и на датум	Стосується і часу, і дати
+app.clockSize	Clock size	Размер часов	Größe der Uhr	Tamaño del reloj	Taille de l'horloge	Rozmiar zegara	Величина сата	Розмір годинника
+app.dateSize	Date size	Размер даты	Größe des Datums	Tamaño de la fecha	Taille de la date	Rozmiar daty	Величина датума	Розмір дати
+months.short	Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec	янв,фев,мар,апр,май,июн,июл,авг,сен,окт,ноя,дек	Jan,Feb,Mär,Apr,Mai,Jun,Jul,Aug,Sep,Okt,Nov,Dez	ene,feb,mar,abr,may,jun,jul,ago,sep,oct,nov,dic	janv,févr,mars,avr,mai,juin,juil,août,sept,oct,nov,déc	sty,lut,mar,kwi,maj,cze,lip,sie,wrz,paź,lis,gru	јан,феб,мар,апр,мај,јун,јул,авг,сеп,окт,нов,дец	січ,лют,бер,кві,тра,чер,лип,сер,вер,жов,лис,гру
+months.long	January,February,March,April,May,June,July,August,September,October,November,December	января,февраля,марта,апреля,мая,июня,июля,августа,сентября,октября,ноября,декабря	Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember	enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre	janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre	stycznia,lutego,marca,kwietnia,maja,czerwca,lipca,sierpnia,września,października,listopada,grudnia	јануара,фебруара,марта,априла,маја,јуна,јула,августа,септембра,октобра,новембра,децембра	січня,лютого,березня,квітня,травня,червня,липня,серпня,вересня,жовтня,листопада,грудня
+days.short	Sun,Mon,Tue,Wed,Thu,Fri,Sat	Вс,Пн,Вт,Ср,Чт,Пт,Сб	So,Mo,Di,Mi,Do,Fr,Sa	dom,lun,mar,mié,jue,vie,sáb	dim,lun,mar,mer,jeu,ven,sam	nd,pn,wt,śr,cz,pt,sb	нед,пон,уто,сре,чет,пет,суб	Нд,Пн,Вт,Ср,Чт,Пт,Сб
+days.long	Sunday,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday	Воскресенье,Понедельник,Вторник,Среда,Четверг,Пятница,Суббота	Sonntag,Montag,Dienstag,Mittwoch,Donnerstag,Freitag,Samstag	domingo,lunes,martes,miércoles,jueves,viernes,sábado	dimanche,lundi,mardi,mercredi,jeudi,vendredi,samedi	niedziela,poniedziałek,wtorek,środa,czwartek,piątek,sobota	недеља,понедељак,уторак,среда,четвртак,петак,субота	Неділя,Понеділок,Вівторок,Середа,Четвер,П'ятниця,Субота
+app.clock.hint	The time above the dock’s icons, the date below its buttons	Время над иконками дока, дата под его кнопками	Uhrzeit über den Symbolen des Docks, Datum unter seinen Tasten	La hora sobre los iconos del dock, la fecha bajo sus botones	L’heure au-dessus des icônes du dock, la date sous ses boutons	Godzina nad ikonami docka, data pod jego przyciskami	Време изнад икона дока, датум испод његових дугмади	Час над іконками дока, дата під його кнопками
+clock.sub	The time above the icons, the date below the buttons	Время над иконками, дата под кнопками	Uhrzeit über den Symbolen, Datum unter den Tasten	La hora sobre los iconos, la fecha bajo los botones	L’heure au-dessus des icônes, la date sous les boutons	Godzina nad ikonami, data pod przyciskami	Време изнад икона, датум испод дугмади	Час над іконками, дата під кнопками
+app.timeFormat.hint	Clock at the top of the dock	Часы вверху дока	Uhr oben im Dock	Reloj en la parte superior del dock	Horloge en haut du dock	Zegar u góry docka	Сат на врху дока	Годинник угорі дока
+app.dateFormat.hint	Date at the bottom of the dock	Дата внизу дока	Datum unten im Dock	Fecha en la parte inferior del dock	Date en bas du dock	Data u dołu docka	Датум на дну дока	Дата внизу дока
+toasts.title	Notifications	Уведомления	Meldungen	Notificaciones	Notifications	Powiadomienia	Обавештења	Повідомлення
+app.toastTop	At the top	Сверху	Oben	Arriba	En haut	U góry	Горе	Згори
+app.toastTop.hint	Off — the balloon appears at the bottom edge	Выключено — уведомления появляются у нижнего края	Aus — die Meldung erscheint an der unteren Kante	Apagado — el aviso aparece en el borde inferior	Désactivé — le message apparaît au bord inférieur	Wyłączone — komunikat pojawia się przy dolnej krawędzi	Искључено — обавештење се појављује при доњој ивици	Вимкнено — повідомлення з'являється біля нижнього краю
+app.toastAlign	Alignment	Выравнивание	Ausrichtung	Alineación	Alignement	Wyrównanie	Поравнање	Вирівнювання
+app.toastAlign.hint	Which side of that edge the balloon sits on	У какой стороны этого края появляется уведомление	An welcher Seite dieser Kante die Meldung sitzt	En qué lado de ese borde se coloca el aviso	De quel côté de ce bord le message se place	Po której stronie tej krawędzi siedzi komunikat	С које стране те ивице обавештење стоји	З якого боку цього краю сидить повідомлення
+align.left	Left	Слева	Links	Izquierda	Gauche	Lewo	Лево	Ліворуч
+align.center	Centre	Центр	Mitte	Centro	Centre	Środek	Средина	Центр
+align.right	Right	Справа	Rechts	Derecha	Droite	Prawo	Десно	Праворуч
+app.autoHide	Close when inactive	Закрывать при неактивности	Bei Inaktivität schließen	Cerrar por inactividad	Fermer en cas d'inactivité	Zamykaj przy braku aktywności	Затвори при неактивности	Закривати при неактивності
+app.autoHide.hint	Seconds without a key press or pointer movement before the app hides; the Settings window never hides	Секунд без нажатий и движения указки до скрытия приложения; окно настроек не скрывается	Sekunden ohne Tastendruck oder Zeigerbewegung, bis sich die App ausblendet; das Einstellungsfenster bleibt offen	Segundos sin pulsar una tecla ni mover el puntero antes de que la app se oculte; la ventana de ajustes no se oculta	Secondes sans touche ni mouvement du pointeur avant que l'appli se masque ; la fenêtre des réglages ne se masque pas	Sekundy bez naciśnięcia przycisku lub ruchu wskaźnika, po których aplikacja się ukryje; okno ustawień nigdy się nie ukrywa	Секунде без притиска тастера или померања показивача пре скривања апликације; прозор подешавања се не скрива	Секунд без натискань і руху вказівника до приховування застосунку; вікно налаштувань не ховається
+app.openFocus	Focus on open	Фокус при открытии	Fokus beim Öffnen	Foco al abrir	Focus à l'ouverture	Fokus po otwarciu	Фокус при отварању	Фокус при відкритті
+app.openFocus.hint	Where the focus stands when the dock is shown	Куда встаёт фокус при показе дока	Wo der Fokus steht, wenn das Dock angezeigt wird	Dónde queda el foco al mostrar el dock	Où se place le focus quand le dock s'affiche	Gdzie ustawia się fokus po pokazaniu docka	Где стоји фокус када се док прикаже	Де стоїть фокус, коли показується док
+app.openFocus.last	Last selected	Последний выбранный	Zuletzt gewählt	Último seleccionado	Dernier sélectionné	Ostatnio wybrany	Последње изабрано	Останній вибраний
+app.openFocus.first	First item	Первый элемент	Erstes Element	Primer elemento	Premier élément	Pierwszy element	Први елемент	Перший елемент
+app.openFocus.end	Last item	Последний элемент	Letztes Element	Último elemento	Dernier élément	Ostatni element	Последњи елемент	Останній елемент
+app.reset	Reset app settings	Сбросить настройки	App-Einstellungen zurücksetzen	Restablecer los ajustes	Réinitialiser les réglages	Zeruj ustawienia aplikacji	Врати подешавања апликације	Скинути налаштування
+app.reset.hint	Back to the defaults; the TV itself is not touched	Вернуть значения по умолчанию; телевизор не затрагивается	Zurück zu den Vorgaben; der Fernseher bleibt unberührt	Vuelta a los valores por defecto; el televisor no se toca	Retour aux valeurs par défaut ; le téléviseur n'est pas touché	Powrót do domyślnych; telewizor pozostaje nietknięty	Назад на подразумевано; телевизор се не дира	Назад до типових; телевізор не змінюється
+app.confirmReset	Reset the settings of this app?	Сбросить настройки приложения?	Die Einstellungen dieser App zurücksetzen?	¿Restablecer los ajustes de esta aplicación?	Réinitialiser les réglages de cette application ?	Wyzerować ustawienia tej aplikacji?	Вратити подешавања ове апликације?	Скинути налаштування цього застосунку?
+info.app	Application	Приложение	Anwendung	Aplicación	Application	Aplikacja	Апликација	Застосунок
+info.version	Version	Версия	Version	Versión	Version	Wersja	Верзија	Версія
+dialog.cancel	Cancel	Отмена	Abbrechen	Cancelar	Annuler	Anuluj	Одустани	Скасувати
+dialog.confirm	Confirm	Подтвердить	Bestätigen	Confirmar	Confirmer	Potwierdź	Потврди	Підтвердити
+dialog.powerOff	The TV will turn off in {n} s	ТВ выключится через {n} с	Der Fernseher schaltet sich in {n} s aus	El televisor se apagará en {n} s	Le téléviseur s'éteindra dans {n} s	TV wyłączy się za {n} s	ТВ ће се искључити за {n} с	ТВ вимкнеться через {n} с
+dialog.restart	The TV will restart in {n} s	ТВ перезагрузится через {n} с	Der Fernseher startet in {n} s neu	El televisor se reiniciará en {n} s	Le téléviseur redémarrera dans {n} s	TV uruchomi się ponownie za {n} s	ТВ ће се поново покренути за {n} с	ТВ перезавантажиться через {n} с
+dialog.powerOff.ask	Turn off the TV?	Выключить ТВ?	Fernseher ausschalten?	¿Apagar el televisor?	Éteindre le téléviseur ?	Wyłączyć TV?	Искључити ТВ?	Вимкнути ТВ?
+dialog.restart.ask	Restart the TV?	Перезагрузить ТВ?	Fernseher neu starten?	¿Reiniciar el televisor?	Redémarrer le téléviseur ?	Uruchomić TV ponownie?	Поново покренути ТВ?	Перезавантажити ТВ?
+hint.openSection	OK — open	OK — открыть	OK — öffnen	OK — abrir	OK — ouvrir	OK — otwórz	OK — отвори	OK — відкрити
+hint.editValue	◀ ▶ — value, OK — done	◀ ▶ — значение, OK — готово	◀ ▶ — Wert, OK — fertig	◀ ▶ — valor, OK — listo	◀ ▶ — valeur, OK — terminé	◀ ▶ — wartość, OK — gotowe	◀ ▶ — вредност, OK — готово	◀ ▶ — значення, OK — готово
+hint.pickOption	OK — select	OK — выбрать	OK — wählen	OK — elegir	OK — choisir	OK — wybierz	OK — изабери	OK — вибрати
+hint.changeValue	OK — change, ◀ — sections	OK — изменить, ◀ — разделы	OK — ändern, ◀ — Abschnitte	OK — cambiar, ◀ — secciones	OK — modifier, ◀ — sections	OK — zmień, ◀ — sekcje	OK — промени, ◀ — одељци	OK — змінити, ◀ — розділи
+hint.scroll	▲ ▼ — scroll	▲ ▼ — прокрутка	▲ ▼ — blättern	▲ ▼ — desplazar	▲ ▼ — défiler	▲ ▼ — przewijaj	▲ ▼ — померај	▲ ▼ — прокрутка
+hint.back	Back — go back	Back — назад	Back — zurück	Back — atrás	Back — retour	Back — wstecz	Back — назад	Back — назад
+value.on	On	Вкл	Ein	Encendido	Activé	Włączone	Укључено	Увімкнено
+value.off	Off	Выкл	Aus	Apagado	Désactivé	Wyłączone	Искључено	Вимкнено
+value.sec	{n} s	{n} сек.	{n} s	{n} s	{n} s	{n} s	{n} сек.	{n} сек.
+toast.launching	Starting {name}…	Запуск {name}…	{name} wird gestartet…	Iniciando {name}…	Lancement de {name}…	Uruchamianie {name}…	Покрећем {name}…	Запуск {name}…
+toast.launchFailed	Could not start {name}	Не удалось запустить {name}	{name} konnte nicht gestartet werden	No se pudo iniciar {name}	Impossible de lancer {name}	Nie udało się uruchomić {name}	{name} није могао да се покрене	Не вдалося запустити {name}
+toast.powerFailed	The TV did not accept the request	ТВ не принял запрос	Der Fernseher hat die Anfrage nicht angenommen	El televisor no aceptó la solicitud	Le téléviseur a refusé la demande	TV nie przyjął żądania	ТВ није прихватио захтев	ТВ не прийняв запит
+toast.applied	Applied	Применено	Übernommen	Aplicado	Appliqué	Zastosowano	Примењено	Застосовано
+toast.failed	Request failed	Запрос не выполнен	Anfrage fehlgeschlagen	La petición falló	Requête échouée	Żądanie się nie udało	Захтев није успео	Запит не вдався
+toast.reset	Settings reset	Настройки сброшены	Einstellungen zurückgesetzt	Ajustes restablecidos	Réglages réinitialisés	Ustawienia wyzerowane	Подешавања враћена	Налаштування скинуто
+apps.list	Apps	Приложения	Apps	Aplicaciones	Applications	Aplikacje	Апликације	Програми
+tweaks.home	Home button	Кнопка HOME	Home-Taste	Botón Inicio	Bouton Accueil	Przycisk Home	Дугме Home	Кнопка HOME
+tweaks.home.hook	HOME opens the dock (key hook)	HOME открывает док (хук кнопки)	HOME öffnet das Dock (Tasten-Hook)	HOME abre el dock (hook de tecla)	HOME ouvre le dock (hook de touche)	HOME otwiera dok (hook klawisza)	HOME отвара док (хук тастера)	HOME відкриває док (хук клавіші)
+tweaks.home.hook.hint	Injects the Input Hook; no LG Home flash. Root required	Внедряет Input Hook; без мигания LG Home. Нужен root	Injiziert den Input Hook; kein LG-Home-Blitz. Root nötig	Inyecta el Input Hook; sin parpadeo de LG Home. Requiere root	Injecte l’Input Hook; pas de flash LG Home. Root requis	Wstrzykuje Input Hook; bez mignięcia LG Home. Wymaga roota	Убацује Input Hook; без блеска LG Home. Потребан root	Вставляє Input Hook; без мигання LG Home. Потрібен root
+tweaks.home.on	HOME now opens the dock	Теперь HOME открывает док	HOME öffnet jetzt das Dock	HOME ahora abre el dock	HOME ouvre maintenant le dock	HOME teraz otwiera dok	HOME сада отвара док	HOME тепер відкриває док
+tweaks.home.off	HOME opens LG Home again	HOME снова открывает LG Home	HOME öffnet wieder LG Home	HOME vuelve a abrir LG Home	HOME rouvre LG Home	HOME znowu otwiera LG Home	HOME поново отвара LG Home	HOME знову відкриває LG Home
+hint.moveApp	▲ ▼ — move, OK — done	▲ ▼ — переместить, OK — готово	▲ ▼ — verschieben, OK — fertig	▲ ▼ — mover, OK — listo	▲ ▼ — déplacer, OK — terminé	▲ ▼ — przenieś, OK — gotowe	▲ ▼ — помери, OK — готово	▲ ▼ — перемістити, OK — готово
+lang.auto	TV settings	Настройки ТВ	TV-Einstellungen	Ajustes del TV	Paramètres du téléviseur	Ustawienia telewizora	Подешавања ТВ-а	Налаштування ТВ
