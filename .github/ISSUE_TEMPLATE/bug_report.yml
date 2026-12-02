@@ -14,7 +14,7 @@ body:
     attributes:
       label: WebOCU Dock version
       description: Settings → About, or the file name of the .ipk.
-      placeholder: "0.3.1"
+      placeholder: "0.4.1"
     validations:
       required: true
   - type: input
@@ -31,12 +31,11 @@ body:
       options:
         - Developer Mode
         - Rooted TV (webosbrew / Homebrew Channel)
-        - Browser (make dev)
     validations:
       required: true
   - type: textarea
     id: logs
     attributes:
       label: Logs or screenshots
-      description: Console lines starting with `[luna]` or `[webocu-dock]`, if you have them.
+      description: The app's log (`make tv-log TV=<ip>`, or `/tmp/webocu-dock.log` in the app's jail), if you have it.
       render: text

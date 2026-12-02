@@ -15,7 +15,8 @@ TV is rooted, and the steps to reproduce.
 
 ## What matters here
 
-The helper service can run as root on a rooted TV, and it answers requests from other apps over
-the luna bus. Reports about the service endpoints in `source/service/service.js` are especially
-welcome, for example a way to make the `/icon` method read files outside the app directories,
-or to start something the user did not ask for.
+On a rooted TV the dock asks the Homebrew Channel to run its scripts as root: `pkg/scripts/collect.sh`
+reads the list of apps and copies their icons, and turns the HOME button on or off (an
+lginputhook keybind, `pkg/homehook/homehook.sh` and its link in `/var/lib/webosbrew/init.d`). Reports
+about a way to make these scripts read, write or start something the user did not ask for (an app
+id, a title or a path from the TV reaching a shell unquoted, for example) are especially welcome.

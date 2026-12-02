@@ -5,3 +5,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+  # And the crates (Cargo.lock).
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: weekly

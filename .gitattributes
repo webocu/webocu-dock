@@ -7,4 +7,4 @@
 *.ico binary
 *.so binary
 *.ipk binary
-source/homehook/ezinject binary
+pkg/homehook/ezinject binary

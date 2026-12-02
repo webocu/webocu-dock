@@ -1,0 +1,16 @@
+{
+  "id": "webocu.dock",
+  "version": "@VERSION@",
+  "vendor": "etix",
+  "type": "native",
+  "main": "webocu-dock",
+  "title": "WebOCU Dock",
+  "appDescription": "WebOS Custom UI app launcher",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "iconColor": "#303030",
+  "defaultWindowType": "popup",
+  "transparent": true,
+  "noSplashOnLaunch": true,
+  "spinnerOnLaunch": false
+}
