@@ -9,8 +9,11 @@ make sim        # the dock in a desktop window (WSLg/X11): arrows, Enter, Esc = 
 make ipk        # -> dist/webocu.dock_<version>_arm.ipk
 make clean      # target/, dist/, build/pkg and build/'s loose files (keeps SDL, the crate cache, fixtures/)
 make distclean  # also all of build/
-make purge      # also fixtures/ and the Docker image
+make purge      # also fixtures/, the Docker image and the bound TV (the volume webocu-dock-home)
 ```
+
+`make shot` keys: `U D L R` arrows, `O` OK, `B` Back, `Y` the menu key, `A` wait for the launch's
+reply, `M<x>,<y>` the pointer, `C` a click, `T<ms>` the capture time after the last key.
 
 The first `make` builds the image `webocu-dock-build:1` (the webosbrew NDK, Rust, SDL dev
 libraries), and `make sdl` builds SDL-webOS into `build/sdl`. The crate cache lives in `build/cargo`.
@@ -25,7 +28,7 @@ toolchain is pinned.
 
 `src/compat.rs` supplies `getauxval`, which the NDK's glibc 2.12 lacks.
 
-`make tv-fixtures TV=…` pulls four things from the TV, read only:
+`make tv-fixtures` pulls four things from the TV, read only:
 - `listApps`;
 - the inputs;
 - the icons they name;
