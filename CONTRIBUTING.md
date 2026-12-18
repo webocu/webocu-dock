@@ -29,16 +29,17 @@ make sim        # the app in a desktop window (WSLg/X11)
 ## Trying a change without a TV
 
 The desktop simulator plays a TV: `make shot` draws one frame after a list of keys (`U D L R` arrows,
-`O` OK, `B` Back, `T<ms>` the capture time; the [README](README.md#build-docker-and-make-only) lists
-them all), `make sim` opens a window. `PREFS=file.json` starts it with those settings, for example
-`{"appLanguage":"de"}`. With `make tv-fixtures TV=…` it draws the TV's real apps, icons and fonts.
+`O` OK, `B` Back, `T<ms>` the capture time; [docs/build.md](docs/build.md) lists them all), and
+`make sim` opens a window. `PREFS=file.json` starts it with those settings, for example
+`{"appLanguage":"de"}`. With `make tv-fixtures` it draws the TV's real apps, icons and fonts.
 
 ## Code conventions
 
 - Rust, formatted by `make fmt` (`rustfmt.toml`), no clippy warnings (`make lint`).
-- The binary depends on libc and the bundled SDL only; add a crate only when it earns its weight on
-  the TV.
-- Comments say why, in plain sentences; the README explains how the parts fit together.
+- Few crates (libc, serde_json, png, ab_glyph) and the bundled SDL; add a crate only when it earns
+  its weight on the TV.
+- Comments say why, in plain sentences; [docs/how-it-works.md](docs/how-it-works.md) explains how
+  the parts fit together.
 - Shell scripts that run on the TV are POSIX sh (busybox): no bashisms.
 
 ## Strings and languages
@@ -76,13 +77,14 @@ attach `dist/webocu.dock_<version>_arm.ipk` to a GitHub release. Then update the
 A rooted TV with an sshd on port 22 (webosbrew):
 
 ```sh
-make tv-install TV=192.168.1.50 TV_PASS=…   # the ipk in dist/, without launching
-make deploy TV=192.168.1.50                  # build, install, launch
-make tv-log TV=192.168.1.50                  # the app's log (read only)
+make tv-add TV=192.168.1.50   # once: asks for root's password and keeps it in the project's volume
+make tv-install               # the ipk in dist/, without launching
+make deploy                   # build, install, launch
+make tv-log                   # the app's log (read only)
 ```
 
-Without `TV_PASS` ssh uses your keys in `~/.ssh`. The [README](README.md#on-the-tv) lists every `tv-*`
-target. A Developer Mode TV takes the ipk through the webOS CLI (`ares-install`).
+An empty password at `tv-add` leaves ssh to your keys in `~/.ssh`. [docs/tv.md](docs/tv.md) lists
+every `tv-*` target. A Developer Mode TV takes the ipk through the webOS CLI (`ares-install`).
 
 ## License
 

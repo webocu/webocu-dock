@@ -27,5 +27,6 @@ ares-install --device tv webocu.dock_<version>_arm.ipk
 ares-launch  --device tv webocu.dock
 ```
 
-On a rooted TV `make tv-install TV=<ip>` installs it over ssh (see [On the TV](tv.md)).
+On a rooted TV `make tv-install` installs it over ssh, once `make tv-add TV=<ip>` has bound the TV
+(see [On the TV](tv.md)).
 Without root the dock still works: it shows the launch points with letter tiles instead of icons.
